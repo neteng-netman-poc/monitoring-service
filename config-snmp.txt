@@ -1,0 +1,6 @@
+configure terminal
+snmp-server community lab123 RO
+snmp-server enable traps snmp
+snmp-server host 192.168.100.1 version 2c lab123
+end
+write memory

@@ -1,0 +1,6 @@
+routername,routerip,community,version
+R1,192.168.100.1,lab123,v2c
+R2,192.168.100.2,lab123,v2c
+R3,192.168.100.3,lab123,v2c
+R4,192.168.100.4,lab123,v2c
+R5,192.168.100.5,lab123,v2c
